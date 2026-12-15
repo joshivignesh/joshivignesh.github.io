@@ -1,12 +1,17 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+description: Professional profile and selected engineering capabilities.
 ---
+
+The public CV will be added after the project showcase is finalized.
+
+For now, the portfolio highlights verified engineering work across:
+
+- ASP.NET Core, Minimal APIs, EF Core, OpenAPI, authentication, and testing
+- .NET workers, Kubernetes, KEDA, Aspire, and CI/CD
+- AI retrieval, evaluation, observability, and multi-agent architecture
+- Azure security, identity, reliability, and production operations
