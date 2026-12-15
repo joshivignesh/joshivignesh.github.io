@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Netherlands · Open to engineering leadership and architecture roles</p>
+    <p>Netherlands · Open to engineering leadership and architecture roles.</p>
 
 selected_papers: false
 social: true
