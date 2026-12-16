@@ -21,10 +21,10 @@ latest_posts:
   enabled: false
 ---
 
-I build production-oriented **.NET and AI systems**: APIs, distributed services, cloud-native workers, retrieval pipelines, evaluation workflows, and secure agent platforms.
+I build .NET and AI systems, mostly APIs, background workers, retrieval services, and cloud applications.
 
-My current focus is the boundary between **modern ASP.NET Core**, **Azure architecture**, and **AI engineering**—where reliability, observability, security, and measurable quality matter as much as the model.
+I work with ASP.NET Core, Azure, EF Core, Kubernetes, and the parts of AI systems that need careful engineering around data, identity, evaluation, and operations.
 
-The portfolio is intentionally evidence-first. Showcase entries are added only when the code, tests, architecture, and reproducible setup have been verified.
+The projects below come from the work I have been building and studying. Each page links to the source repository and explains the main technical decisions.
 
-[View selected projects](/projects/) · [View GitHub](https://github.com/joshivignesh) · [Connect on LinkedIn](https://www.linkedin.com/in/joshivignesh/)
+[View projects](/projects/) · [View GitHub](https://github.com/joshivignesh) · [Connect on LinkedIn](https://www.linkedin.com/in/joshivignesh/)

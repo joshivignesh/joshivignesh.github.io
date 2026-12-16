@@ -6,8 +6,8 @@ importance: 2
 category: ai
 ---
 
-A .NET project exploring semantic retrieval mechanics, vector representations, cosine similarity, and testable search behavior.
+This project implements semantic search in .NET. It stores vector representations, compares them with cosine similarity, and returns the closest matches for a query.
 
-**Evidence gate:** retrieval assumptions, benchmark results, and a reproducible demo path are being added before this becomes a final showcase entry.
+The code focuses on the retrieval path and the tests around ranking and similarity calculations.
 
 [Source repository](https://github.com/joshivignesh/dotnet-project-vault/tree/main/03-ef-core10-vector-search)

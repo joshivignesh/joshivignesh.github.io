@@ -6,8 +6,8 @@ importance: 3
 category: dotnet
 ---
 
-A .NET worker-service project focused on event-driven processing, Kubernetes deployment, KEDA scaling triggers, and operational behavior under load.
+This worker processes events in the background and runs on Kubernetes. KEDA provides the scaling trigger, while the worker handles the processing and retry path.
 
-**Evidence gate:** manifests, scaling behavior, retry semantics, and executable verification are being reviewed before final publication.
+The repository includes the worker code, Kubernetes manifests, and tests for the processing behavior.
 
 [Source repository](https://github.com/joshivignesh/dotnet-project-vault/tree/main/05-keda-worker-net10)

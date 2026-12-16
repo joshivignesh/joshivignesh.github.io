@@ -6,8 +6,8 @@ importance: 4
 category: ai
 ---
 
-An AI/data-platform architecture that moves from content extraction to normalized PostgreSQL records, retrieval APIs, and learning experiences.
+This platform takes learning material through four steps: extraction, normalization, storage, and retrieval. PostgreSQL stores the normalized records, and the API exposes them to the learning application.
 
-**Evidence gate:** only the public-safe, reproducible parts of the platform will be promoted here after the smallest end-to-end slice and retrieval quality evidence are verified.
+The main design question is how to keep source content, normalized records, and retrieved context separate so each part can be changed without rewriting the rest of the system.
 
 [Source repository](https://github.com/joshivignesh/All-Learning-App-Project)

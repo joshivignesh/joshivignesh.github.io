@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Selected .NET, Azure, and AI engineering projects with evidence-first write-ups.
+description: Selected .NET, Azure, and AI projects.
 nav: true
 nav_order: 3
 display_categories: [dotnet, ai]

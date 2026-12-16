@@ -7,11 +7,11 @@ nav_order: 5
 description: Professional profile and selected engineering capabilities.
 ---
 
-The public CV will be added after the project showcase is finalized.
+The CV is being prepared. In the meantime, the project pages describe the systems, tools, and engineering decisions behind the work.
 
-For now, the portfolio highlights verified engineering work across:
+Areas I work in:
 
 - ASP.NET Core, Minimal APIs, EF Core, OpenAPI, authentication, and testing
 - .NET workers, Kubernetes, KEDA, Aspire, and CI/CD
-- AI retrieval, evaluation, observability, and multi-agent architecture
-- Azure security, identity, reliability, and production operations
+- Retrieval, evaluation, observability, and multi-agent systems
+- Azure identity, security, reliability, and operations
