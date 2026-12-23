@@ -18,8 +18,9 @@ Projects are described in terms of the problem, the implementation, and the trad
 ## Current projects
 
 - .NET 10 clean architecture API
-- .NET semantic/vector search
+- .NET vector search
 - Cloud-native .NET worker with KEDA
-- AI learning-content data platform
+- Meta-search vertical slice with rank fusion
+- Document intelligence automation with human review
 
-Some project details are still being expanded as the code and documentation develop.
+The [engineering decisions page](_pages/decisions.md) records the trade-offs behind this work. Each project page links to the source repository.
