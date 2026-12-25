@@ -11,8 +11,7 @@ contact_note: >
 description: >
   Vignesh Joshi — .NET and AI engineer working with ASP.NET Core, Azure, and distributed applications.
 footer_text: >
-  Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  <a href="/cv/">CV</a> · <a href="/decisions/">Engineering decisions</a> · <a href="/projects/">Projects</a>
 keywords: .NET, C#, Azure, AI engineering, multi-agent systems, ASP.NET Core, portfolio
 lang: en
 icon: 🧭

@@ -35,7 +35,7 @@ I work with ASP.NET Core, Azure, EF Core, Kubernetes, and the parts of AI system
 ### Recently shipped
 
 - **23 Dec 2026** — [Human review workflow](https://github.com/joshivignesh/document-intelligence-automation/commit/e2c0fcb): approve, reject, and edit decisions with append-only audit events.
-- **16 Dec 2026** — [Dependency update](https://github.com/joshivignesh/dotnet-project-vault/commit/7492b72) after a vulnerable transitive NuGet package was found in the .NET project vault.
 - **21 Dec 2026** — [Meta-search vertical slice](https://github.com/joshivignesh/meta-search-spike/commit/df27df5): multi-source fan-out, rank fusion, and per-user domain rules.
+- **16 Dec 2026** — [Dependency update](https://github.com/joshivignesh/dotnet-project-vault/commit/7492b72) after a vulnerable transitive NuGet package was found in the .NET project vault.
 
 [View projects](/projects/) · [Read engineering decisions](/decisions/) · [View GitHub](https://github.com/joshivignesh) · [Connect on LinkedIn](https://www.linkedin.com/in/joshivignesh/)
