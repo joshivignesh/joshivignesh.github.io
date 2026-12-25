@@ -11,7 +11,10 @@ description: Roles, education, and links to the code behind the work.
 
 ### Experience
 
-**Current · Netherlands** — .NET and Azure engineering on an engagement with Arcadis as the end client.
+**Current — Arcadis, Amsterdam (Netherlands)** — .NET and React implementation work.
+
+- Implementing application code across .NET services and React interfaces.
+- Building a document uploader that uses the Microsoft Graph / SharePoint API to place documents in SharePoint.
 
 **09/2025 – 02/2026 — Senior Full Stack Engineer, BNYN Softech India (Nevada, USA · hybrid)**
 
