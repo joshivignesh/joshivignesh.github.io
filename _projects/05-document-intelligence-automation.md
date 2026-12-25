@@ -14,6 +14,6 @@ Invoice extraction returns four required fields with per-field confidence. Valid
 
 **If you asked me about this:** the interesting part is what happens to an uncertain result. It goes to a review queue where a human can approve, reject with a note, or edit a field; each decision writes an append-only audit event with the actor and the old and new values. The [review service](https://github.com/joshivignesh/document-intelligence-automation/blob/main/src/DocumentIntelligence.Application/Review.cs) and [its tests](https://github.com/joshivignesh/document-intelligence-automation/blob/main/tests/DocumentIntelligence.Application.Tests/ReviewServiceTests.cs) are the shortest path into that decision.
 
-The repository has twenty-two passing unit tests and documented API smoke checks.
+The repository has twenty-eight passing unit tests and documented API smoke checks. The [model-service client](https://github.com/joshivignesh/document-intelligence-automation/blob/main/src/DocumentIntelligence.Application/ModelService.cs) adds a bounded-timeout HTTP contract with retries for transient failures and a deterministic local fallback, so the service runs without a Python model or credentials.
 
 [Source repository](https://github.com/joshivignesh/document-intelligence-automation) · [Review workflow commit](https://github.com/joshivignesh/document-intelligence-automation/commit/e2c0fcb)

@@ -15,6 +15,10 @@ description: Roles, education, and links to the code behind the work.
 
 - Implementing application code across .NET services and React interfaces.
 - Building a document uploader that uses the Microsoft Graph / SharePoint API to place documents in SharePoint.
+- Building React views for upload status and retry, so failed or incomplete uploads are visible to the user.
+- Implementing .NET endpoints that coordinate uploads and return structured status to the client.
+- Using Microsoft Graph upload sessions for larger documents so uploads can resume instead of restarting.
+- Keeping SharePoint-specific calls behind an interface so the upload flow can be exercised locally without tenant access.
 
 **09/2025 – 02/2026 — Senior Full Stack Engineer, BNYN Softech India (Nevada, USA · hybrid)**
 
